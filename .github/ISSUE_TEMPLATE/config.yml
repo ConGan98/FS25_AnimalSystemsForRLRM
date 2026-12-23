@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and chat
+    url: https://discord.gg/mJhcwgfvz4
+    about: Ask on Discord. Please keep issues for problems and ideas.
+  - name: Realistic Livestock RM problems
+    url: https://github.com/rittermod/FS25_RealisticLivestockRM/issues
+    about: Diseases, breeding, genetics and the animal dealer are part of Ritter's mod.

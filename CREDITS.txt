@@ -1,0 +1,25 @@
+CREDITS - Animal Systems for RLRM (FS25_AnimalSystemsForRLRM)
+
+Animal Systems for RLRM is by Con_Gan. It grew out of Animal Herding Lite
+by Arrow-kb (github.com/Arrow-kb) and Pasture Grazing System by Con_Gan.
+Parts of its animation and visual-cache code are still Arrow-kb's. They
+are released under the Mod's licence with his permission.
+
+These parts were made by others. They are not covered by the Mod's licence
+and remain their owners'.
+- Shed, dairy and parlour models and some of their textures: built with
+  RhodTehMod's Modular Shed Starter Pack, used under its licence for free
+  mods. The models and textures remain RhodTehMod's.
+- Lely Luna cow brush prefab: Agrar Design Austria (contributors
+  Konstii.ls, credits n0tr3adY).
+- Concrete042A texture (cattle crush): ambientCG.com, CC0.
+- Farming Simulator 25 base-game textures, sounds and models, used,
+  referenced or recoloured: GIANTS Software.
+
+Required mods, not included (download them from their own pages):
+- Realistic Livestock RM by Ritter.
+- You're Grounded by Ritter.
+- More Animal Husbandries Possible by modelleicher.
+- Cow Breeds Pack for RLRM and Sheep Breeds Pack for RLRM by Con_Gan.
+
+Licence: see LICENCE.txt.

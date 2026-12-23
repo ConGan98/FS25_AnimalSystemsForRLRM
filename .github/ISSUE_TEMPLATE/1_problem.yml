@@ -1,0 +1,91 @@
+name: Report a problem
+description: Something is broken, wrong or crashing
+labels: ["bug", "new"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping to test. Please report **one problem per form**.
+
+        First turn on **Debug logging** (Animal Systems menu > Settings > Debug), save, load the save again and make the problem happen again. Without that, the log doesn't show enough.
+  - type: input
+    id: version
+    attributes:
+      label: Animal Systems version
+      description: It is shown in the game's mod list.
+      placeholder: "0.0.5.0"
+    validations:
+      required: true
+  - type: input
+    id: rlrm
+    attributes:
+      label: Realistic Livestock RM version
+      placeholder: "1.5.0.0"
+    validations:
+      required: true
+  - type: input
+    id: map
+    attributes:
+      label: Map
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: What is it about?
+      options:
+        - Animals moving or getting stuck
+        - Pastures and grazing
+        - Lanes, gates and transport
+        - Milking
+        - Sheds and buildings
+        - Crush, shearing box and hand tools
+        - Feeding, water and pushers
+        - Menus, texts and translations
+        - Slow game or stutter
+        - Crash or won't load
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Say which animals and which shed or pen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen?
+      placeholder: |
+        1. Place a sheep shed
+        2. Send 10 ewes from the pasture to it
+        3. They stop at the gate
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: log.txt
+      description: |
+        Drag the file in here. It is in Documents\My Games\FarmingSimulator2025. Attach the file rather than pasting the text.
+        It can show your Windows user name in folder paths, so replace that first if you would rather not share it.
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or video
+      description: Optional, but very useful for anything you can see.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: I looked through the open issues and this isn't there.
+          required: true
+        - label: I downloaded the zip from this repo's Releases page and haven't changed it.
+          required: true
+        - label: Debug logging was on when I made the problem happen.
+          required: true

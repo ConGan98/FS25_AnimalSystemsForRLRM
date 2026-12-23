@@ -1,0 +1,30 @@
+name: Suggest an idea
+description: Something you would like added or changed
+labels: ["idea", "new"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One idea per form, please. The mod is one person's hobby, so not every idea will be made.
+
+        Multiplayer is already known about: it won't be looked at until all the animals are in.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How would it help your farm?
+      description: How it is done on a real farm is useful too. Photos are welcome.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: I looked through the open issues and nobody has suggested this.
+          required: true

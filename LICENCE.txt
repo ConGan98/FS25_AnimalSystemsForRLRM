@@ -1,0 +1,67 @@
+PERSONAL USE LICENCE (NO REDISTRIBUTION)
+
+Mod: Animal Systems for RLRM (FS25_AnimalSystemsForRLRM)
+Copyright (c) 2026 Con_Gan. All rights reserved, except as set out below.
+
+1. What this licence covers
+This licence covers everything in Animal Systems for RLRM ("the Mod") made
+by or for Con_Gan: Lua scripts, 3D models (.i3d, .i3d.shapes and their
+source files), textures (.dds), XML, menu layouts, translations, icons,
+sounds and documentation.
+
+
+It does not cover:
+- GIANTS Software's base-game content that the Mod uses, references or
+  recolours. That stays GIANTS Software's and is used under its terms for
+  Farming Simulator mods.
+- The third-party parts listed in CREDITS.txt. Each stays its owner's and
+  is under its owner's terms. Con_Gan cannot give anyone permission to
+  reuse those parts.
+
+2. What you may do
+- Download, install and play the Mod in Farming Simulator 25, free of
+  charge.
+- Change your own copy (scripts, models, textures, XML) for your own game.
+- Make videos, streams, screenshots and guides that show the Mod,
+  including monetised ones. A credit to Con_Gan and a link to the official
+  download is appreciated.
+- Make add-on mods that work with the Mod and release them free of charge.
+  An add-on may call the Mod's add-on API, use its shed types in its own
+  placeables, and copy the add-on guide's example add-ons (a separate
+  download) and the XML blocks the guide says to copy. An add-on must not
+  contain any other file from the Mod: list the Mod as a dependency.
+- Make maps and savegames that use the Mod and share them, as long as the
+  Mod itself is not included. Link to the official download instead.
+
+3. What you may not do without Con_Gan's written permission
+- Share the Mod, changed or not, anywhere: websites, file hosts, Discord
+  servers, mod packs, storefronts or mirrors. Link to the official
+  download instead.
+- Take models, parts, textures, sounds, code or XML out of the Mod for
+  another mod, map, prefab or project, except as section 2 allows for
+  add-ons.
+- Claim the Mod or any part of it as your own work, or remove its credits.
+- Sell the Mod, put it behind a paywall or early-access fee, bundle it with
+  paid content, or make money from the Mod's files themselves. Monetised
+  videos and streams are fine (section 2).
+
+4. Official download and contact
+The Mod is official only when downloaded from its GitHub releases page:
+https://github.com/ConGan98/FS25_AnimalSystemsForRLRM/releases
+
+Ask for permission, report bugs or send fixes on the Issues page of that
+GitHub repository, or on Con_Gan's Discord: https://discord.gg/mJhcwgfvz4
+
+5. Fixes and contributions
+Please send fixes, translations and ideas to Con_Gan rather than releasing
+your own copy. By sending one, you agree that Con_Gan may use it in the
+Mod under this licence. You will be credited if you want to be.
+
+6. Ending your permission
+If you break this licence, your permission to use the Mod ends. Con_Gan may
+ask any site or host to remove copies shared without permission.
+
+7. No warranty
+The Mod is provided "as is", without warranty of any kind. To the extent
+the law allows, Con_Gan is not liable for lost or damaged savegames, mod
+conflicts, crashes or any other problem from using or changing the Mod.

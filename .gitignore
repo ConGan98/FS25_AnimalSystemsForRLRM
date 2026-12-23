@@ -1,0 +1,11 @@
+# The mod itself never goes in this repo: zips are attached to releases.
+*.zip
+*.lua
+*.i3d
+*.shapes
+*.dds
+*.blend
+*.blend1
+log.txt
+*.tmp
+Thumbs.db
