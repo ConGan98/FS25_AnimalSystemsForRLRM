@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping to test. Please report **one problem per form**.
+        Thanks for helping to test. This is a beta, so issues are expected and reports really help. Please report **one problem per form**.
 
         First turn on **Debug logging** (Animal Systems menu > Settings > Debug), save, load the save again and make the problem happen again. Without that, the log doesn't show enough.
   - type: input

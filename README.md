@@ -16,6 +16,11 @@
   <a href="https://discord.gg/mJhcwgfvz4"><b>Discord</b></a>
 </p>
 
+> [!WARNING]
+> **This mod is a beta. Expect issues.** Some parts are new and only lightly tested, and things may change between
+> versions. Back up your save before you install or update, and try it on a spare farm before your main one.
+> If something breaks, please [report it](#reporting-a-problem).
+
 ![A farm with Animal Systems sheds and pastures](images/farm.jpg)
 
 Animal Systems takes over how livestock live and move on your farm. Animals graze, chew, lie down and wander in
@@ -23,10 +28,6 @@ their own time. They walk from field to shed along lanes you draw, come in to be
 treated and shorn by hand.
 
 It covers **cattle, calves, sheep and goats**.
-
-> [!WARNING]
-> **This is a beta.** Expect bugs, and expect things to change. Back up your save first, and learn the mod on a
-> spare farm before you use it on your main one.
 
 ## Before you install
 
@@ -58,6 +59,10 @@ All five are required. Get the latest version of each.
 5. Turn them all on when you start or load your save.
 
 **Updating:** close the game fully, back up your save, then replace the old zip with the new one.
+
+**Released or in development:** only the zips on the Releases page are meant for playing, and for now they are all
+betas. The `main` branch matches the latest release. The `dev` branch is work in progress, so it can describe things
+that aren't in a release yet.
 
 This page is the only official download. A copy from anywhere else may be old or changed.
 
