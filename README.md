@@ -157,6 +157,8 @@ there:
 `log.txt` can show your Windows user name in folder paths. Issues here are public, so replace it first if you would
 rather not share it.
 
+Reports and ideas sent here are also posted on the mod's Discord.
+
 For questions and chat, use the [Discord](https://discord.gg/mJhcwgfvz4).
 
 ## Making add-ons

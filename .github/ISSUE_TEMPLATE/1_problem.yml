@@ -44,7 +44,7 @@ body:
         - Menus, texts and translations
         - Slow game or stutter
         - Crash or won't load
-        - Something else
+        - Another mod, a map, or something else
     validations:
       required: true
   - type: textarea

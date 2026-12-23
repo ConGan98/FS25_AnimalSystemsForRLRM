@@ -8,6 +8,23 @@ body:
         One idea per form, please. The mod is one person's hobby, so not every idea will be made.
 
         Multiplayer is already known about: it won't be looked at until all the animals are in.
+  - type: dropdown
+    id: area
+    attributes:
+      label: What is it about?
+      options:
+        - Animals and how they behave
+        - Pastures and grazing
+        - Lanes, gates and transport
+        - Crush, shearing box and hand tools
+        - Milking
+        - Sheds and buildings
+        - Menus and herd register
+        - New animals
+        - Other mods and maps
+        - Something else
+    validations:
+      required: true
   - type: textarea
     id: idea
     attributes:

@@ -1,0 +1,26 @@
+# Puts each issue in the Discord's #asr-bugs or #asr-suggestions. See .github/scripts/discord_post.py.
+name: Issues to Discord
+
+on:
+  issues:
+    types: [opened, closed, reopened]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python3 .github/scripts/discord_post.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          DISCORD_BUGS_WEBHOOK: ${{ secrets.DISCORD_BUGS_WEBHOOK }}
+          DISCORD_IDEAS_WEBHOOK: ${{ secrets.DISCORD_IDEAS_WEBHOOK }}
