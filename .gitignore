@@ -1,11 +1,31 @@
-# The mod itself never goes in this repo: zips are attached to releases.
+# The mod itself never goes in this repo: players get it as a zip attached to a release.
+# So everything is ignored, and only the files listed here can be added.
+/*
+
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/LICENCE.txt
+!/CREDITS.txt
+
+!/.github/
+!/images/
+/images/*
+!/images/*.jpg
+!/images/*.png
+
+# Never, wherever they are
 *.zip
 *.lua
 *.i3d
 *.shapes
+*.anim
 *.dds
 *.blend
 *.blend1
-log.txt
 *.tmp
+*.log
+log.txt
+__pycache__/
 Thumbs.db
